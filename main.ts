@@ -10,6 +10,9 @@
 // Outside the grader's container, MAKEFUN_BOT_DIR and MAKEFUN_OUTPUT_DIR stand in for /bot and /output:
 //   mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
+// Entry: 4 quote posts by @WangTao7778, each quoting a different @makefunai post from the pool
+// (floor post 2130102330930467037 onward), each with play code makefun-gold-glacier-hippo,
+// and each original post liked from the same account. Submitted 2026-12-10.
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
