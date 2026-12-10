@@ -13,6 +13,7 @@
 // Entry: 4 quote posts by @WangTao7778, each quoting a different @makefunai post from the pool
 // (floor post 2130102330930467037 onward), each with play code makefun-gold-glacier-hippo,
 // and each original post liked from the same account. Submitted 2026-12-10.
+// Scoring: 2 points per repost/quote of my posts, 1 per like; top 50 share $100.
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
